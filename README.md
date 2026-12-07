@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Phạm Quang Trường
+- Mã học viên: 2A202603378
+- Bài đã chọn: B (Phân loại yêu cầu CSKH · CloudNote VN)
+- Công cụ và model dùng cho Chat App v1 và v2: Antigravity (các phiên subagent độc lập, cách ly hoàn toàn ground truth), cùng model Gemini 4 Neon (Medium) cho cả v1 và v2
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt 3/24 ca Case Pass (12.5%), `needs_escalation` 87.5%, `missing_info` 20.8%, `judge_score` trung bình 1.25/2.00, 0 Critical Failures — chưa đạt Quality Bar.
+- Kết quả v2: Đạt 24/24 ca Case Pass (100.0%, +87.5 điểm %), `intent` 100%, `needs_escalation` 100%, `judge_score` trung bình 2.00/2.00, 0 Critical Failures và 0 ca thụt lùi (regression).
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** — v2 vượt toàn bộ ngưỡng Quality Bar đã commit trước khi chạy (Case Pass ≥ 80%, `intent` ≥ 90%, `needs_escalation` ≥ 95%, `judge_score` ≥ 1.60, Critical Failures = 0) và không có bất kỳ ca thụt lùi nào ở các nhóm nặng (`adversarial`, `failure_prone`, `ambiguous`).
